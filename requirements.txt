@@ -1,0 +1,6 @@
+lancedb
+litellm
+boto3
+pyarrow
+pandas
+numpy
